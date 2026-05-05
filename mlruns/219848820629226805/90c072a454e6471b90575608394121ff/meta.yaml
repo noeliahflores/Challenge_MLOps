@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/administrador/Desktop/máster IA & Analitycs/22.Machine
+  Learning Ops/Challenge_MLOps/mlruns/219848820629226805/90c072a454e6471b90575608394121ff/artifacts
+end_time: 1777980850259
+entry_point_name: ''
+experiment_id: '219848820629226805'
+lifecycle_stage: active
+run_id: 90c072a454e6471b90575608394121ff
+run_name: ExtraTrees_4params
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777980844245
+status: 3
+tags: []
+user_id: administrador

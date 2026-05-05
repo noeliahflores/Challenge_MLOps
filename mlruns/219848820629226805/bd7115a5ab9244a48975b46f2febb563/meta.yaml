@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/administrador/Desktop/máster IA & Analitycs/22.Machine
+  Learning Ops/Challenge_MLOps/mlruns/219848820629226805/bd7115a5ab9244a48975b46f2febb563/artifacts
+end_time: 1777980827474
+entry_point_name: ''
+experiment_id: '219848820629226805'
+lifecycle_stage: active
+run_id: bd7115a5ab9244a48975b46f2febb563
+run_name: LogisticRegression_3params
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777980821129
+status: 3
+tags: []
+user_id: administrador

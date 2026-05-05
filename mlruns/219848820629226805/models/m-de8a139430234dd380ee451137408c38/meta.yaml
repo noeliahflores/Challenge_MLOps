@@ -1,0 +1,11 @@
+artifact_location: file:///Users/administrador/Desktop/máster IA & Analitycs/22.Machine
+  Learning Ops/Challenge_MLOps/mlruns/219848820629226805/models/m-de8a139430234dd380ee451137408c38/artifacts
+creation_timestamp: 1777975992206
+experiment_id: '219848820629226805'
+last_updated_timestamp: 1777975995484
+model_id: m-de8a139430234dd380ee451137408c38
+model_type: null
+name: model
+source_run_id: 28720cfcc20f45eb83cfaa9a58389465
+status: 2
+status_message: null
